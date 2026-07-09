@@ -1,108 +1,93 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(MyApp());
+  print(3 != 4);
 }
 
 class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+  MyApp({super.key});
 
-  // This widget is the root of your application.
+  String name = 'John Oluwatosin';
+  int age = 26;
+  double height = 5.9;
+  bool isBeginner = false;
+
   @override
   Widget build(BuildContext context) {
+  for (int i = 0; i <= 10; i++) {
+    if (i==6){
+      break;
+    }
+    print(i);
+  }
+   
+    
+    if (age == 25 && !isBeginner) {
+      print('You are a developer!');7890423178
+    } else if (age != 26) {
+      print('WE DONT KNOW YOU!');
+    } else if (age == 26) {
+      print('You are a goat!');
+    }
+    String grade = '1';
+
+    switch (grade) {
+      case 'A':
+        print('Execellent!');
+        break;
+      case 'B':
+        print('Good grade keep it up');
+        break;
+      case 'C':
+        print('Average grade');
+        break;
+      case 'D':
+        print('You can do better');
+        break;
+      case 'F':
+        print('You need to improve!');
+        break;
+      default:
+        print('invalid grade!!!');
+    }
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: Scaffold(),
+      // home: const MyHomePage(title: 'Flutter Dema Home Page'),
+      debugShowCheckedModeBanner: false,
     );
   }
 }
 
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key, required this.title});
 
-  // This widget is the home page of your application. It is stateful, meaning
-  // that it has a State object (defined below) that contains fields that affect
-  // how it looks.
+/*
+2 * 2 --> 4
+9 % 4 --> 1
+1 != 2 --> true
 
-  // This class is the configuration for the state. It holds the values (in this
-  // case the title) provided by the parent (in this case the App widget) and
-  // used by the build method of the State. Fields in a Widget subclass are
-  // always marked "final".
+OPERATORS
+1. Arithmetic Operators
+2. Relational Operators
 
-  final String title;
+AND/ OR Operators
+isBeginner && age < 18 --> false
+isBeginner || age < 18 --> true
+!isBeginner --> true
 
-  @override
-  State<MyHomePage> createState() => _MyHomePageState();
+! age <30 --> false
+isBegginer || age !== 30
+!isBeginner && !age == 30 --> true
+
+CONTROL FLOW STATEMENTS
+if (something is true) {
+do something
+  }else {
+do something else
 }
 
-class _MyHomePageState extends State<MyHomePage> {
-  int _counter = 0;
+if (age>18){
+print{'you are an adult'}
 
-  void _incrementCounter() {
-    setState(() {
-      // This call to setState tells the Flutter framework that something has
-      // changed in this State, which causes it to rerun the build method below
-      // so that the display can reflect the updated values. If we changed
-      // _counter without calling setState(), then the build method would not be
-      // called again, and so nothing would appear to happen.
-      _counter++;
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    // This method is rerun every time setState is called, for instance as done
-    // by the _incrementCounter method above.
-    //
-    // The Flutter framework has been optimized to make rerunning build methods
-    // fast, so that you can just rebuild anything that needs updating rather
-    // than having to individually change instances of widgets.
-    return Scaffold(
-      appBar: AppBar(
-        // TRY THIS: Try changing the color here to a specific color (to
-        // Colors.amber, perhaps?) and trigger a hot reload to see the AppBar
-        // change color while the other colors stay the same.
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        // Here we take the value from the MyHomePage object that was created by
-        // the App.build method, and use it to set our appbar title.
-        title: Text(widget.title),
-      ),
-      body: Center(
-        // Center is a layout widget. It takes a single child and positions it
-        // in the middle of the parent.
-        child: Column(
-          // Column is also a layout widget. It takes a list of children and
-          // arranges them vertically. By default, it sizes itself to fit its
-          // children horizontally, and tries to be as tall as its parent.
-          //
-          // Column has various properties to control how it sizes itself and
-          // how it positions its children. Here we use mainAxisAlignment to
-          // center the children vertically; the main axis here is the vertical
-          // axis because Columns are vertical (the cross axis would be
-          // horizontal).
-          //
-          // TRY THIS: Invoke "debug painting" (choose the "Toggle Debug Paint"
-          // action in the IDE, or press "p" in the console), to see the
-          // wireframe for each widget.
-          mainAxisAlignment: .center,
-          children: [
-            const Text('You have pushed the button this many times:'),
-            Text(
-              '$_counter',
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-          ],
-        ),
-      ),
-      floatingActionButton: FloatingActionButton(
-        onPressed: _incrementCounter,
-        tooltip: 'Increment',
-        child: const Icon(Icons.add),
-      ),
-    );
-  }
-}
+LOOPS
+For loops reqires the following (Initailization; condition; iteration)
+*/
